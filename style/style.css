@@ -386,8 +386,8 @@ body.paper .btn-ghost {
 }
 
 .band-light {
-  background: var(--paper);
-  color: var(--paper-ink);
+  background: var(--bg);
+  color: var(--ink);
 }
 
 .band-head {
@@ -417,7 +417,7 @@ body.paper .btn-ghost {
 .band-light .band-head p,
 .band-light .page-hero p,
 body.paper .page-hero p {
-  color: var(--paper-muted);
+  color: var(--muted);
 }
 
 .split {
@@ -622,10 +622,10 @@ body.paper .timeline p {
 
 .about-profile {
   padding: 28px;
-  border: 1px solid rgba(20, 33, 28, 0.1);
+  border: 1px solid var(--line);
   border-radius: 24px;
-  background: #fffdf8;
-  box-shadow: 0 18px 48px rgba(20, 33, 28, 0.07);
+  background: #14211c;
+  box-shadow: var(--shadow);
 }
 
 .about-profile .kicker,
@@ -646,7 +646,7 @@ body.paper .timeline p {
 
 .about-location {
   margin: 8px 0 20px;
-  color: var(--paper-muted);
+  color: var(--muted);
 }
 
 .about-profile .fact-list {
@@ -686,7 +686,7 @@ body.paper .timeline p {
 .about-story p:not(.kicker) {
   max-width: 42rem;
   margin: 0 0 14px;
-  color: var(--paper-muted);
+  color: var(--muted);
   font-size: 1.04rem;
 }
 
@@ -703,9 +703,9 @@ body.paper .timeline p {
 
 .about-focus-card {
   padding: 20px;
-  border: 1px solid rgba(20, 33, 28, 0.1);
+  border: 1px solid var(--line);
   border-radius: 18px;
-  background: rgba(255, 253, 248, 0.72);
+  background: rgba(244, 239, 228, 0.04);
 }
 
 .about-focus-card h3 {
@@ -717,7 +717,7 @@ body.paper .timeline p {
 
 .about-focus-card p {
   margin: 0;
-  color: var(--paper-muted);
+  color: var(--muted);
   font-size: 0.96rem;
 }
 
